@@ -1,8 +1,8 @@
 # Info JTMK — pelan laman web
 
-- Nama:NUR HAYANI
+- Nama:NUR HAYANI BINTI MUHAMMAD SOFIAN
 - No. pendaftaran:10DIT26F1040
-- Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Balik Pulau)
+- Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Seberang Perai)
 
 ## Halaman
 
